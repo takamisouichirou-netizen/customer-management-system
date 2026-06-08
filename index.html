@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+
+<head>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>顧客管理システム</h1>
+
+    <h2>顧客登録</h2>
+
+    <label for="customerName">顧客名</label><br>
+    <input type="text" id="customerName" placeholder="顧客名を入力"><br><br>
+
+    <label for="phoneNumber">電話番号</label><br>
+    <input type="text" id="phoneNumber" placeholder="電話番号を入力"><br><br>
+
+    <label for="productName">購入商品</label><br>
+    <input type="text" id="productName" placeholder="商品名を入力"><br><br>
+
+    <button id="addButton">登録</button>
+
+    <hr>
+
+    <h2>顧客検索</h2>
+
+    <input type="text" id="searchBox" placeholder="顧客名で検索">
+
+    <button id="downloadButton">
+    CSVダウンロード
+    </button>
+
+    <hr>
+
+    <h2>顧客一覧</h2>
+
+    <p id="customerCount">顧客数: 0件</p>
+
+    <table id="customerTable">
+    <thead>
+        <tr>
+            <th>顧客名</th>
+            <th>電話番号</th>
+            <th>購入商品</th>
+            <th>登録日時</th>
+            <th>操作</th>
+        </tr>
+    </thead>
+
+    <tbody id="customerList">
+    </tbody>
+</table>
+
+</div>  
+    
+
+<script src="script.js"></script>
+</body>
+</html>
